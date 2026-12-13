@@ -1,0 +1,413 @@
+[
+ {
+  "id": "138-homicidio",
+  "nombre": "Homicidio",
+  "articulo": "138",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "139-asesinato",
+  "nombre": "Asesinato",
+  "articulo": "139",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "147_1-lesiones",
+  "nombre": "Lesiones",
+  "articulo": "147.1",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "147_2-lesiones lev",
+  "nombre": "Lesiones leves",
+  "articulo": "147.2",
+  "leve": true,
+  "grupo": "Personas"
+ },
+ {
+  "id": "147_3-maltrato de ",
+  "nombre": "Maltrato de obra",
+  "articulo": "147.3",
+  "leve": true,
+  "grupo": "Personas"
+ },
+ {
+  "id": "148-lesiones agr",
+  "nombre": "Lesiones agravadas",
+  "articulo": "148",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "153-maltrato en ",
+  "nombre": "Maltrato en el ámbito de la pareja o familiar",
+  "articulo": "153",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "169y171-amenazas",
+  "nombre": "Amenazas",
+  "articulo": "169 y 171",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "171_7-amenazas lev",
+  "nombre": "Amenazas leves",
+  "articulo": "171.7",
+  "leve": true,
+  "grupo": "Personas"
+ },
+ {
+  "id": "172_1-coacciones",
+  "nombre": "Coacciones",
+  "articulo": "172.1",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "172_3-coacciones l",
+  "nombre": "Coacciones leves",
+  "articulo": "172.3",
+  "leve": true,
+  "grupo": "Personas"
+ },
+ {
+  "id": "172ter-acoso",
+  "nombre": "Acoso",
+  "articulo": "172 ter",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "173_1-trato degrad",
+  "nombre": "Trato degradante",
+  "articulo": "173.1",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "173_2-violencia ha",
+  "nombre": "Violencia habitual",
+  "articulo": "173.2",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "173_4-injurias o v",
+  "nombre": "Injurias o vejaciones leves en el ámbito familiar",
+  "articulo": "173.4",
+  "leve": true,
+  "grupo": "Personas"
+ },
+ {
+  "id": "178-agresión sex",
+  "nombre": "Agresión sexual",
+  "articulo": "178",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "179-violación",
+  "nombre": "Violación",
+  "articulo": "179",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "181-agresión sex",
+  "nombre": "Agresión sexual a menor de dieciséis años",
+  "articulo": "181",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "197-descubrimien",
+  "nombre": "Descubrimiento y revelación de secretos",
+  "articulo": "197",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "202-allanamiento",
+  "nombre": "Allanamiento de morada",
+  "articulo": "202",
+  "leve": false,
+  "grupo": "Personas"
+ },
+ {
+  "id": "234_1-hurto",
+  "nombre": "Hurto",
+  "articulo": "234.1",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "234_2-hurto leve",
+  "nombre": "Hurto leve",
+  "articulo": "234.2",
+  "leve": true,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ],
+  "aviso": "Delito leve si no excede de 400 euros, salvo multirreincidencia (art. 234.2 CP, redacción LO 1/2026)."
+ },
+ {
+  "id": "235-hurto agrava",
+  "nombre": "Hurto agravado",
+  "articulo": "235",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "237y238-robo con fue",
+  "nombre": "Robo con fuerza",
+  "articulo": "237 y 238",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "241-robo en casa",
+  "nombre": "Robo en casa habitada",
+  "articulo": "241",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "242-robo con vio",
+  "nombre": "Robo con violencia o intimidación",
+  "articulo": "242",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia",
+   "arma"
+  ]
+ },
+ {
+  "id": "244-hurto o robo",
+  "nombre": "Hurto o robo de uso de vehículo",
+  "articulo": "244",
+  "leve": false,
+  "grupo": "Patrimonio"
+ },
+ {
+  "id": "245-usurpación",
+  "nombre": "Usurpación",
+  "articulo": "245",
+  "leve": false,
+  "grupo": "Patrimonio"
+ },
+ {
+  "id": "248y249-estafa",
+  "nombre": "Estafa",
+  "articulo": "248 y 249",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ],
+  "aviso": "Leve si no excede de 400 euros."
+ },
+ {
+  "id": "253-apropiación ",
+  "nombre": "Apropiación indebida",
+  "articulo": "253",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "255-defraudación",
+  "nombre": "Defraudación de fluido eléctrico",
+  "articulo": "255",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "263-daños",
+  "nombre": "Daños",
+  "articulo": "263",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "298-receptación",
+  "nombre": "Receptación",
+  "articulo": "298",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "301-blanqueo",
+  "nombre": "Blanqueo",
+  "articulo": "301",
+  "leve": false,
+  "grupo": "Patrimonio",
+  "campos": [
+   "cuantia"
+  ]
+ },
+ {
+  "id": "368-tráfico de d",
+  "nombre": "Tráfico de drogas",
+  "articulo": "368",
+  "leve": false,
+  "grupo": "Salud pública",
+  "campos": [
+   "sustancia"
+  ]
+ },
+ {
+  "id": "369y370-tráfico de d",
+  "nombre": "Tráfico de drogas, tipos agravados",
+  "articulo": "369 y 370",
+  "leve": false,
+  "grupo": "Salud pública",
+  "campos": [
+   "sustancia"
+  ]
+ },
+ {
+  "id": "379_1-conducción c",
+  "nombre": "Conducción con exceso de velocidad",
+  "articulo": "379.1",
+  "leve": false,
+  "grupo": "Seguridad vial"
+ },
+ {
+  "id": "379_2-conducción b",
+  "nombre": "Conducción bajo alcohol o drogas",
+  "articulo": "379.2",
+  "leve": false,
+  "grupo": "Seguridad vial",
+  "campos": [
+   "alcoholemia"
+  ]
+ },
+ {
+  "id": "380-conducción t",
+  "nombre": "Conducción temeraria",
+  "articulo": "380",
+  "leve": false,
+  "grupo": "Seguridad vial"
+ },
+ {
+  "id": "383-negativa a l",
+  "nombre": "Negativa a las pruebas",
+  "articulo": "383",
+  "leve": false,
+  "grupo": "Seguridad vial"
+ },
+ {
+  "id": "384-conducción s",
+  "nombre": "Conducción sin permiso",
+  "articulo": "384",
+  "leve": false,
+  "grupo": "Seguridad vial"
+ },
+ {
+  "id": "390a392-falsedad doc",
+  "nombre": "Falsedad documental",
+  "articulo": "390 a 392",
+  "leve": false,
+  "grupo": "Falsedades"
+ },
+ {
+  "id": "393-uso de docum",
+  "nombre": "Uso de documento falso",
+  "articulo": "393",
+  "leve": false,
+  "grupo": "Falsedades"
+ },
+ {
+  "id": "550-atentado",
+  "nombre": "Atentado",
+  "articulo": "550",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia",
+  "campos": [
+   "arma"
+  ]
+ },
+ {
+  "id": "556_1-resistencia ",
+  "nombre": "Resistencia o desobediencia grave",
+  "articulo": "556.1",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia"
+ },
+ {
+  "id": "556_2-falta de res",
+  "nombre": "Falta de respeto a la autoridad",
+  "articulo": "556.2",
+  "leve": true,
+  "grupo": "Orden público y Administración de Justicia"
+ },
+ {
+  "id": "557-desórdenes p",
+  "nombre": "Desórdenes públicos",
+  "articulo": "557",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia"
+ },
+ {
+  "id": "564-tenencia ilí",
+  "nombre": "Tenencia ilícita de armas",
+  "articulo": "564",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia",
+  "campos": [
+   "arma"
+  ]
+ },
+ {
+  "id": "468-quebrantamie",
+  "nombre": "Quebrantamiento de condena o medida",
+  "articulo": "468",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia"
+ },
+ {
+  "id": "456-acusación o ",
+  "nombre": "Acusación o denuncia falsa",
+  "articulo": "456",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia"
+ },
+ {
+  "id": "510-delito de od",
+  "nombre": "Delito de odio",
+  "articulo": "510",
+  "leve": false,
+  "grupo": "Orden público y Administración de Justicia"
+ }
+]

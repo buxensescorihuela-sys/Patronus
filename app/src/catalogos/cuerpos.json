@@ -1,0 +1,48 @@
+[
+ {
+  "id": "me",
+  "nombre": "Mossos d'Esquadra",
+  "dependencias": [
+   "Comisaría de Ciutat Vella",
+   "Comisaría de l'Eixample",
+   "Comisaría de Sants-Montjuïc",
+   "Comisaría de Les Corts",
+   "Comisaría de Sarrià-Sant Gervasi",
+   "Comisaría de Gràcia",
+   "Comisaría de Horta-Guinardó",
+   "Comisaría de Nou Barris",
+   "Comisaría de Sant Andreu",
+   "Comisaría de Sant Martí"
+  ]
+ },
+ {
+  "id": "pn",
+  "nombre": "Policía Nacional",
+  "dependencias": []
+ },
+ {
+  "id": "gc",
+  "nombre": "Guardia Civil",
+  "dependencias": []
+ },
+ {
+  "id": "gub",
+  "nombre": "Guardia Urbana de Barcelona",
+  "dependencias": []
+ },
+ {
+  "id": "pl",
+  "nombre": "Policía Local",
+  "dependencias": []
+ },
+ {
+  "id": "pp",
+  "nombre": "Policía Portuaria",
+  "dependencias": []
+ },
+ {
+  "id": "sva",
+  "nombre": "Vigilancia Aduanera",
+  "dependencias": []
+ }
+]

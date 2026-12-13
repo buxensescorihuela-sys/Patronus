@@ -1,0 +1,458 @@
+[
+ {
+  "id": "ES",
+  "nombre": "España"
+ },
+ {
+  "id": "MA",
+  "nombre": "Marruecos"
+ },
+ {
+  "id": "DZ",
+  "nombre": "Argelia"
+ },
+ {
+  "id": "RO",
+  "nombre": "Rumanía"
+ },
+ {
+  "id": "CO",
+  "nombre": "Colombia"
+ },
+ {
+  "id": "PE",
+  "nombre": "Perú"
+ },
+ {
+  "id": "EC",
+  "nombre": "Ecuador"
+ },
+ {
+  "id": "VE",
+  "nombre": "Venezuela"
+ },
+ {
+  "id": "HN",
+  "nombre": "Honduras"
+ },
+ {
+  "id": "PK",
+  "nombre": "Pakistán"
+ },
+ {
+  "id": "CN",
+  "nombre": "China"
+ },
+ {
+  "id": "IT",
+  "nombre": "Italia"
+ },
+ {
+  "id": "FR",
+  "nombre": "Francia"
+ },
+ {
+  "id": "SN",
+  "nombre": "Senegal"
+ },
+ {
+  "id": "GM",
+  "nombre": "Gambia"
+ },
+ {
+  "id": "GE",
+  "nombre": "Georgia"
+ },
+ {
+  "id": "BO",
+  "nombre": "Bolivia"
+ },
+ {
+  "id": "DO",
+  "nombre": "República Dominicana"
+ },
+ {
+  "id": "NG",
+  "nombre": "Nigeria"
+ },
+ {
+  "id": "UA",
+  "nombre": "Ucrania"
+ },
+ {
+  "id": "RU",
+  "nombre": "Rusia"
+ },
+ {
+  "id": "TN",
+  "nombre": "Túnez"
+ },
+ {
+  "id": "BD",
+  "nombre": "Bangladés"
+ },
+ {
+  "id": "IN",
+  "nombre": "India"
+ },
+ {
+  "id": "PH",
+  "nombre": "Filipinas"
+ },
+ {
+  "id": "BR",
+  "nombre": "Brasil"
+ },
+ {
+  "id": "AR",
+  "nombre": "Argentina"
+ },
+ {
+  "id": "CL",
+  "nombre": "Chile"
+ },
+ {
+  "id": "PY",
+  "nombre": "Paraguay"
+ },
+ {
+  "id": "CU",
+  "nombre": "Cuba"
+ },
+ {
+  "id": "AL",
+  "nombre": "Albania"
+ },
+ {
+  "id": "BG",
+  "nombre": "Bulgaria"
+ },
+ {
+  "id": "PL",
+  "nombre": "Polonia"
+ },
+ {
+  "id": "PT",
+  "nombre": "Portugal"
+ },
+ {
+  "id": "DE",
+  "nombre": "Alemania"
+ },
+ {
+  "id": "GB",
+  "nombre": "Reino Unido"
+ },
+ {
+  "id": "NL",
+  "nombre": "Países Bajos"
+ },
+ {
+  "id": "BE",
+  "nombre": "Bélgica"
+ },
+ {
+  "id": "IE",
+  "nombre": "Irlanda"
+ },
+ {
+  "id": "ML",
+  "nombre": "Malí"
+ },
+ {
+  "id": "GN",
+  "nombre": "Guinea"
+ },
+ {
+  "id": "GH",
+  "nombre": "Ghana"
+ },
+ {
+  "id": "CM",
+  "nombre": "Camerún"
+ },
+ {
+  "id": "EG",
+  "nombre": "Egipto"
+ },
+ {
+  "id": "SY",
+  "nombre": "Siria"
+ },
+ {
+  "id": "IQ",
+  "nombre": "Irak"
+ },
+ {
+  "id": "AF",
+  "nombre": "Afganistán"
+ },
+ {
+  "id": "IR",
+  "nombre": "Irán"
+ },
+ {
+  "id": "TR",
+  "nombre": "Turquía"
+ },
+ {
+  "id": "MD",
+  "nombre": "Moldavia"
+ },
+ {
+  "id": "RS",
+  "nombre": "Serbia"
+ },
+ {
+  "id": "BA",
+  "nombre": "Bosnia y Herzegovina"
+ },
+ {
+  "id": "HR",
+  "nombre": "Croacia"
+ },
+ {
+  "id": "LT",
+  "nombre": "Lituania"
+ },
+ {
+  "id": "LV",
+  "nombre": "Letonia"
+ },
+ {
+  "id": "EE",
+  "nombre": "Estonia"
+ },
+ {
+  "id": "MX",
+  "nombre": "México"
+ },
+ {
+  "id": "UY",
+  "nombre": "Uruguay"
+ },
+ {
+  "id": "NI",
+  "nombre": "Nicaragua"
+ },
+ {
+  "id": "SV",
+  "nombre": "El Salvador"
+ },
+ {
+  "id": "GT",
+  "nombre": "Guatemala"
+ },
+ {
+  "id": "US",
+  "nombre": "Estados Unidos"
+ },
+ {
+  "id": "CA",
+  "nombre": "Canadá"
+ },
+ {
+  "id": "JP",
+  "nombre": "Japón"
+ },
+ {
+  "id": "KR",
+  "nombre": "Corea del Sur"
+ },
+ {
+  "id": "VN",
+  "nombre": "Vietnam"
+ },
+ {
+  "id": "NP",
+  "nombre": "Nepal"
+ },
+ {
+  "id": "LK",
+  "nombre": "Sri Lanka"
+ },
+ {
+  "id": "MR",
+  "nombre": "Mauritania"
+ },
+ {
+  "id": "LY",
+  "nombre": "Libia"
+ },
+ {
+  "id": "SD",
+  "nombre": "Sudán"
+ },
+ {
+  "id": "SO",
+  "nombre": "Somalia"
+ },
+ {
+  "id": "ER",
+  "nombre": "Eritrea"
+ },
+ {
+  "id": "ET",
+  "nombre": "Etiopía"
+ },
+ {
+  "id": "CI",
+  "nombre": "Costa de Marfil"
+ },
+ {
+  "id": "BF",
+  "nombre": "Burkina Faso"
+ },
+ {
+  "id": "SL",
+  "nombre": "Sierra Leona"
+ },
+ {
+  "id": "LR",
+  "nombre": "Liberia"
+ },
+ {
+  "id": "AO",
+  "nombre": "Angola"
+ },
+ {
+  "id": "CG",
+  "nombre": "Congo"
+ },
+ {
+  "id": "CD",
+  "nombre": "República Democrática del Congo"
+ },
+ {
+  "id": "ZA",
+  "nombre": "Sudáfrica"
+ },
+ {
+  "id": "KE",
+  "nombre": "Kenia"
+ },
+ {
+  "id": "GR",
+  "nombre": "Grecia"
+ },
+ {
+  "id": "AT",
+  "nombre": "Austria"
+ },
+ {
+  "id": "CH",
+  "nombre": "Suiza"
+ },
+ {
+  "id": "SE",
+  "nombre": "Suecia"
+ },
+ {
+  "id": "NO",
+  "nombre": "Noruega"
+ },
+ {
+  "id": "DK",
+  "nombre": "Dinamarca"
+ },
+ {
+  "id": "FI",
+  "nombre": "Finlandia"
+ },
+ {
+  "id": "HU",
+  "nombre": "Hungría"
+ },
+ {
+  "id": "CZ",
+  "nombre": "Chequia"
+ },
+ {
+  "id": "SK",
+  "nombre": "Eslovaquia"
+ },
+ {
+  "id": "SI",
+  "nombre": "Eslovenia"
+ },
+ {
+  "id": "BY",
+  "nombre": "Bielorrusia"
+ },
+ {
+  "id": "AM",
+  "nombre": "Armenia"
+ },
+ {
+  "id": "AZ",
+  "nombre": "Azerbaiyán"
+ },
+ {
+  "id": "KZ",
+  "nombre": "Kazajistán"
+ },
+ {
+  "id": "UZ",
+  "nombre": "Uzbekistán"
+ },
+ {
+  "id": "IL",
+  "nombre": "Israel"
+ },
+ {
+  "id": "PS",
+  "nombre": "Palestina"
+ },
+ {
+  "id": "LB",
+  "nombre": "Líbano"
+ },
+ {
+  "id": "JO",
+  "nombre": "Jordania"
+ },
+ {
+  "id": "SA",
+  "nombre": "Arabia Saudí"
+ },
+ {
+  "id": "AE",
+  "nombre": "Emiratos Árabes Unidos"
+ },
+ {
+  "id": "KW",
+  "nombre": "Kuwait"
+ },
+ {
+  "id": "QA",
+  "nombre": "Catar"
+ },
+ {
+  "id": "YE",
+  "nombre": "Yemen"
+ },
+ {
+  "id": "ID",
+  "nombre": "Indonesia"
+ },
+ {
+  "id": "MY",
+  "nombre": "Malasia"
+ },
+ {
+  "id": "TH",
+  "nombre": "Tailandia"
+ },
+ {
+  "id": "AU",
+  "nombre": "Australia"
+ },
+ {
+  "id": "XX",
+  "nombre": "Apátrida"
+ },
+ {
+  "id": "ZZ",
+  "nombre": "Desconocida"
+ }
+]

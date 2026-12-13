@@ -1,0 +1,24 @@
+{
+  "_leeme": "Plantilla. Antes de usarla, en el micro PC: python patronus_importar.py --inspeccionar-crm, ajusta tablas y columnas a las reales de crm.db (las que usan crear_cliente, crear_expediente y crear_plazo de crm_mcp.py) y pon verificado: true. Mientras sea false, el importador no toca el CRM. Valores disponibles entre llaves: {nombre} {apellidos} {nombre_completo} {documento} {telefono} {nacionalidad} {correo} {domicilio} {designa} {telefonema} {delito} {carpeta} {situacion} {fase} {uuid} {cliente_id} {expediente_id}; en plazos además {descripcion} {vence} {vence_fecha} {base} {estado}.",
+  "verificado": false,
+  "clientes": {
+    "tabla": "clientes",
+    "id": "id",
+    "columna_documento": "dni",
+    "columna_nombre": "nombre",
+    "campos": { "nombre": "{nombre_completo}", "dni": "{documento}", "telefono": "{telefono}" },
+    "actualizables": ["telefono"]
+  },
+  "expedientes": {
+    "tabla": "expedientes",
+    "id": "id",
+    "campos": { "cliente_id": "{cliente_id}", "asunto": "Turno de oficio: {delito}", "turno_oficio": 1, "carpeta": "{carpeta}" },
+    "actualizables": ["asunto"]
+  },
+  "plazos": {
+    "tabla": "plazos",
+    "id": "id",
+    "campos": { "expediente_id": "{expediente_id}", "descripcion": "{descripcion} (provisional, {base})", "fecha": "{vence_fecha}" },
+    "actualizables": ["descripcion", "fecha"]
+  }
+}

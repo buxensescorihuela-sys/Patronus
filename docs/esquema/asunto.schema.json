@@ -1,0 +1,862 @@
+{
+  "$id": "https://patronus.local/asunto.schema.json",
+  "title": "PATRONUS — asunto.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number"
+    },
+    "asunto": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        },
+        "schemaVersion": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "deviceId": {
+          "type": "string"
+        },
+        "clienteId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "prueba": {
+          "type": "boolean"
+        },
+        "origen": {
+          "type": "string",
+          "enum": [
+            "telefonema",
+            "designa",
+            "designa_derivada"
+          ]
+        },
+        "numDesigna": {
+          "type": "string"
+        },
+        "numTelefonema": {
+          "type": "string"
+        },
+        "fechaAviso": {
+          "type": "string"
+        },
+        "rol": {
+          "type": "string",
+          "enum": [
+            "investigado",
+            "victima",
+            "perjudicado",
+            "acusacion",
+            "doble"
+          ]
+        },
+        "delitos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "codigo": {
+                "type": "string"
+              },
+              "nombre": {
+                "type": "string"
+              },
+              "articulo": {
+                "type": "string"
+              },
+              "leve": {
+                "type": "boolean"
+              },
+              "principal": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "codigo",
+              "nombre",
+              "articulo",
+              "leve",
+              "principal"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "intervinientes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nombre": {
+                "type": "string"
+              },
+              "relacion": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "nombre",
+              "relacion"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "procedimientos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "organo": {
+                "type": "string"
+              },
+              "tipo": {
+                "type": "string"
+              },
+              "numero": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "organo",
+              "tipo",
+              "numero"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "situacion": {
+          "type": "string",
+          "enum": [
+            "detenido",
+            "libertad",
+            "libertad_medidas",
+            "prision",
+            "condena"
+          ]
+        },
+        "fase": {
+          "type": "string",
+          "enum": [
+            "comisaria",
+            "juzgado",
+            "cautelares",
+            "procedimiento"
+          ]
+        },
+        "tipoAsunto": {
+          "type": "string",
+          "enum": [
+            "adultos",
+            "menores",
+            "vsm"
+          ]
+        },
+        "estado": {
+          "type": "string",
+          "enum": [
+            "activo",
+            "cerrado"
+          ]
+        },
+        "motivoCierre": {
+          "type": "string"
+        },
+        "guardiaId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "crm": {
+          "type": "object",
+          "properties": {
+            "clienteId": {
+              "type": "string"
+            },
+            "expedienteId": {
+              "type": "string"
+            },
+            "carpeta": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "clienteId",
+            "expedienteId",
+            "carpeta"
+          ],
+          "additionalProperties": false
+        },
+        "ultimaExportacion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ultimoReciboConfirmado": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "createdAt",
+        "updatedAt",
+        "schemaVersion",
+        "deviceId",
+        "clienteId",
+        "prueba",
+        "origen",
+        "numDesigna",
+        "numTelefonema",
+        "fechaAviso",
+        "rol",
+        "delitos",
+        "intervinientes",
+        "procedimientos",
+        "situacion",
+        "fase",
+        "tipoAsunto",
+        "estado",
+        "motivoCierre",
+        "guardiaId",
+        "crm",
+        "ultimaExportacion",
+        "ultimoReciboConfirmado"
+      ],
+      "additionalProperties": false
+    },
+    "cliente": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        },
+        "schemaVersion": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "deviceId": {
+          "type": "string"
+        },
+        "nombre": {
+          "type": "string"
+        },
+        "apellidos": {
+          "type": "string"
+        },
+        "alias": {
+          "type": "string"
+        },
+        "sexo": {
+          "type": "string",
+          "enum": [
+            "h",
+            "m",
+            "x",
+            ""
+          ]
+        },
+        "fechaNacimiento": {
+          "type": "string"
+        },
+        "nacionalidad": {
+          "type": "string"
+        },
+        "lugarNacimiento": {
+          "type": "string"
+        },
+        "tipoDocumento": {
+          "type": "string",
+          "enum": [
+            "dni",
+            "nie",
+            "tie",
+            "pasaporte",
+            "otro",
+            "indocumentado",
+            ""
+          ]
+        },
+        "numDocumento": {
+          "type": "string"
+        },
+        "identidadDudosa": {
+          "type": "boolean"
+        },
+        "idiomas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interprete": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "si",
+                "no",
+                "nc"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sabeLeerEscribir": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "si",
+                "no",
+                "nc"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "telefonos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "correo": {
+          "type": "string"
+        },
+        "domicilio": {
+          "type": "string"
+        },
+        "contactos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nombre": {
+                "type": "string"
+              },
+              "parentesco": {
+                "type": "string"
+              },
+              "telefono": {
+                "type": "string"
+              },
+              "autorizaContacto": {
+                "type": "string",
+                "enum": [
+                  "si",
+                  "no",
+                  "nc"
+                ]
+              }
+            },
+            "required": [
+              "nombre",
+              "parentesco",
+              "telefono",
+              "autorizaContacto"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "extranjeria": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        },
+        "salud": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        },
+        "arraigo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uuid",
+                "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+              },
+              "fecha": {
+                "type": "string"
+              },
+              "origen": {
+                "type": "string",
+                "enum": [
+                  "comisaria",
+                  "juzgado",
+                  "revision"
+                ]
+              },
+              "factores": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "estado": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "si",
+                            "no",
+                            "nc"
+                          ]
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "valores": {
+                      "type": "object",
+                      "propertyNames": {
+                        "type": "string"
+                      },
+                      "additionalProperties": {}
+                    },
+                    "documentado": {
+                      "type": "boolean"
+                    },
+                    "aportadoEnVista": {
+                      "type": "boolean"
+                    },
+                    "quienTrae": {
+                      "type": "string"
+                    },
+                    "telefonoQuien": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "estado",
+                    "valores",
+                    "documentado"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "riesgos": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {}
+              },
+              "alternativas": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "notas": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "fecha",
+              "origen",
+              "factores",
+              "riesgos",
+              "alternativas",
+              "notas"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "informadoProteccionDatos": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "createdAt",
+        "updatedAt",
+        "schemaVersion",
+        "deviceId",
+        "nombre",
+        "apellidos",
+        "alias",
+        "sexo",
+        "fechaNacimiento",
+        "nacionalidad",
+        "lugarNacimiento",
+        "tipoDocumento",
+        "numDocumento",
+        "identidadDudosa",
+        "idiomas",
+        "interprete",
+        "sabeLeerEscribir",
+        "telefonos",
+        "correo",
+        "domicilio",
+        "contactos",
+        "extranjeria",
+        "salud",
+        "arraigo",
+        "informadoProteccionDatos"
+      ],
+      "additionalProperties": false
+    },
+    "asistencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "deviceId": {
+            "type": "string"
+          },
+          "asuntoId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "datos": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {}
+          }
+        },
+        "required": [
+          "id",
+          "createdAt",
+          "updatedAt",
+          "schemaVersion",
+          "deviceId",
+          "asuntoId",
+          "datos"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "plazos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "deviceId": {
+            "type": "string"
+          },
+          "asuntoId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "descripcion": {
+            "type": "string"
+          },
+          "desde": {
+            "type": "string"
+          },
+          "vence": {
+            "type": "string"
+          },
+          "regimen": {
+            "type": "string",
+            "enum": [
+              "horas_naturales",
+              "dias_habiles",
+              "dias_naturales"
+            ]
+          },
+          "base": {
+            "type": "string"
+          },
+          "provisional": {
+            "type": "boolean"
+          },
+          "manual": {
+            "type": "boolean"
+          },
+          "estado": {
+            "type": "string",
+            "enum": [
+              "pendiente",
+              "cumplido",
+              "vencido"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "createdAt",
+          "updatedAt",
+          "schemaVersion",
+          "deviceId",
+          "asuntoId",
+          "tipo",
+          "descripcion",
+          "desde",
+          "vence",
+          "regimen",
+          "base",
+          "provisional",
+          "manual",
+          "estado"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "escritosSugeridos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "deviceId": {
+            "type": "string"
+          },
+          "asuntoId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "plantilla": {
+            "type": "string"
+          },
+          "plazoId": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid",
+                "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "datosClave": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {}
+          },
+          "estado": {
+            "type": "string",
+            "enum": [
+              "pendiente",
+              "encargado",
+              "presentado",
+              "descartado"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "createdAt",
+          "updatedAt",
+          "schemaVersion",
+          "deviceId",
+          "asuntoId",
+          "tipo",
+          "motivo",
+          "plantilla",
+          "plazoId",
+          "datosClave",
+          "estado"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "eventos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "deviceId": {
+            "type": "string"
+          },
+          "asuntoId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "fecha": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "texto": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "createdAt",
+          "updatedAt",
+          "schemaVersion",
+          "deviceId",
+          "asuntoId",
+          "fecha",
+          "tipo",
+          "texto"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "abogado": {
+      "type": "object",
+      "properties": {
+        "nombre": {
+          "type": "string"
+        },
+        "colegio": {
+          "type": "string"
+        },
+        "numColegiado": {
+          "type": "string"
+        },
+        "turnos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "partidoHabitual": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "nombre",
+        "colegio",
+        "numColegiado",
+        "turnos",
+        "partidoHabitual"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "asunto",
+    "cliente",
+    "asistencias",
+    "plazos",
+    "escritosSugeridos",
+    "eventos",
+    "abogado"
+  ],
+  "additionalProperties": false
+}

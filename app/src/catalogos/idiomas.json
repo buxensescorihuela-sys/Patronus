@@ -1,0 +1,114 @@
+[
+ {
+  "id": "es",
+  "nombre": "Castellano"
+ },
+ {
+  "id": "ca",
+  "nombre": "Catalán"
+ },
+ {
+  "id": "ar",
+  "nombre": "Árabe"
+ },
+ {
+  "id": "ary",
+  "nombre": "Árabe marroquí (dariya)"
+ },
+ {
+  "id": "zgh",
+  "nombre": "Tamazight / bereber"
+ },
+ {
+  "id": "fr",
+  "nombre": "Francés"
+ },
+ {
+  "id": "en",
+  "nombre": "Inglés"
+ },
+ {
+  "id": "ro",
+  "nombre": "Rumano"
+ },
+ {
+  "id": "ur",
+  "nombre": "Urdu"
+ },
+ {
+  "id": "pa",
+  "nombre": "Panyabí"
+ },
+ {
+  "id": "zh",
+  "nombre": "Chino"
+ },
+ {
+  "id": "ru",
+  "nombre": "Ruso"
+ },
+ {
+  "id": "uk",
+  "nombre": "Ucraniano"
+ },
+ {
+  "id": "ka",
+  "nombre": "Georgiano"
+ },
+ {
+  "id": "it",
+  "nombre": "Italiano"
+ },
+ {
+  "id": "pt",
+  "nombre": "Portugués"
+ },
+ {
+  "id": "wo",
+  "nombre": "Wolof"
+ },
+ {
+  "id": "bn",
+  "nombre": "Bengalí"
+ },
+ {
+  "id": "hi",
+  "nombre": "Hindi"
+ },
+ {
+  "id": "tl",
+  "nombre": "Tagalo"
+ },
+ {
+  "id": "de",
+  "nombre": "Alemán"
+ },
+ {
+  "id": "bg",
+  "nombre": "Búlgaro"
+ },
+ {
+  "id": "pl",
+  "nombre": "Polaco"
+ },
+ {
+  "id": "sq",
+  "nombre": "Albanés"
+ },
+ {
+  "id": "tr",
+  "nombre": "Turco"
+ },
+ {
+  "id": "fa",
+  "nombre": "Persa"
+ },
+ {
+  "id": "ps",
+  "nombre": "Pastún"
+ },
+ {
+  "id": "lse",
+  "nombre": "Lengua de signos"
+ }
+]
